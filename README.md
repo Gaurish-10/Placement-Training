@@ -1,1 +1,25 @@
-# Placement-Training
+# Placement Training
+
+Java exercises for placement training.
+
+## Bubble Sort
+
+`BubbleSort.java` contains an implementation of the bubble sort algorithm.
+
+### Run
+
+```bash
+javac BubbleSort.java
+java BubbleSort
+```
+
+## Selection Sort
+
+`SelectionSort.java` contains an implementation of the selection sort algorithm.
+
+### Run
+
+```bash
+javac SelectionSort.java
+java SelectionSort
+```
