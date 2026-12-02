@@ -23,3 +23,14 @@ java BubbleSort
 javac SelectionSort.java
 java SelectionSort
 ```
+
+## Insertion Sort
+
+`InsertionSort.java` contains an implementation of the insertion sort algorithm.
+
+### Run
+
+```bash
+javac InsertionSort.java
+java InsertionSort
+```
