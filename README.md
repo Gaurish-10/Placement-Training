@@ -34,3 +34,25 @@ java SelectionSort
 javac InsertionSort.java
 java InsertionSort
 ```
+
+## Linear Search
+
+`LinearSearch.java` contains an implementation of the linear search algorithm.
+
+### Run
+
+```bash
+javac LinearSearch.java
+java LinearSearch
+```
+
+## Binary Search
+
+`BinarySearch.java` contains an implementation of the binary search algorithm.
+
+### Run
+
+```bash
+javac BinarySearch.java
+java BinarySearch
+```
