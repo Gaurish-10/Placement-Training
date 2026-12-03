@@ -19,6 +19,9 @@ A collection of Java and C++ exercises covering fundamental algorithms and matri
 | Linear Search | Searches for a target by checking every element | `javac LinearSearch.java && java LinearSearch` |
 | Binary Search | Searches a sorted array using divide-and-conquer | `javac BinarySearch.java && java BinarySearch` |
 | String Recursion | Reverses a string and checks for a palindrome | `javac main.java && java main` |
+| Singly Linked List | Adds, deletes, and prints nodes through a menu | `javac SLL.java && java SLL` |
+| Circular Linked List | Adds, deletes, and prints circular nodes through a menu | `javac CLL.java && java CLL` |
+| Doubly Linked List | Adds, deletes, and prints bidirectional nodes through a menu | `javac DLL.java && java DLL` |
 
 ### Sorting
 
@@ -34,6 +37,12 @@ A collection of Java and C++ exercises covering fundamental algorithms and matri
 ### Recursion
 
 - **String Reversal and Palindrome:** `main.java`
+
+### Data Structures
+
+- **Singly Linked List:** `SLL.java` — menu for adding, deleting, and printing nodes
+- **Circular Linked List:** `CLL.java` — menu for circular insertion, deletion, and display
+- **Doubly Linked List:** `DLL.java` — menu for bidirectional insertion, deletion, and display
 
 ## C++ Programs
 
@@ -56,6 +65,9 @@ Placement Training/
 ├── LinearSearch.java
 ├── BinarySearch.java
 ├── main.java
+├── SLL.java
+├── CLL.java
+├── DLL.java
 ├── Matrix.cpp
 ├── Print.cpp
 ├── MatrixRowSum.cpp
