@@ -22,6 +22,7 @@ A collection of Java and C++ exercises covering fundamental algorithms and matri
 | Singly Linked List | Adds, deletes, and prints nodes through a menu | `javac SLL.java && java SLL` |
 | Circular Linked List | Adds, deletes, and prints circular nodes through a menu | `javac CLL.java && java CLL` |
 | Doubly Linked List | Adds, deletes, and prints bidirectional nodes through a menu | `javac DLL.java && java DLL` |
+| Binary Tree Traversals | Performs in-order, pre-order, and post-order traversals | `javac DSATree.java && java DSATree` |
 
 ### Sorting
 
@@ -43,6 +44,7 @@ A collection of Java and C++ exercises covering fundamental algorithms and matri
 - **Singly Linked List:** `SLL.java` — menu for adding, deleting, and printing nodes
 - **Circular Linked List:** `CLL.java` — menu for circular insertion, deletion, and display
 - **Doubly Linked List:** `DLL.java` — menu for bidirectional insertion, deletion, and display
+- **Binary Tree Traversals:** `DSATree.java` — demonstrates in-order, pre-order, and post-order traversal
 
 ## C++ Programs
 
@@ -68,6 +70,7 @@ Placement Training/
 ├── SLL.java
 ├── CLL.java
 ├── DLL.java
+├── DSATree.java
 ├── Matrix.cpp
 ├── Print.cpp
 ├── MatrixRowSum.cpp
