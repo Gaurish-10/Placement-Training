@@ -1,6 +1,6 @@
 # Placement Training
 
-A collection of Java and C++ exercises covering fundamental algorithms and matrix operations.
+A collection of Java and C++ exercises covering fundamental algorithms, data structures, array problems, and matrix operations.
 
 ## Contents
 
@@ -23,6 +23,16 @@ A collection of Java and C++ exercises covering fundamental algorithms and matri
 | Circular Linked List | Adds, deletes, and prints circular nodes through a menu | `javac CLL.java && java CLL` |
 | Doubly Linked List | Adds, deletes, and prints bidirectional nodes through a menu | `javac DLL.java && java DLL` |
 | Binary Tree Traversals | Performs in-order, pre-order, and post-order traversals | `javac DSATree.java && java DSATree` |
+| Baseball Game | Implements a stack-based baseball score calculator | `javac BaseballGame.java && java BaseballGame` |
+| Container With Most Water | Finds the largest area between two height values | `javac ContainerWithMostWater.java && java ContainerWithMostWater` |
+| Create Target Array in Given Order | Builds an array by inserting values at specified indices | `javac CreateTargetArrayInGivenOrder.java && java CreateTargetArrayInGivenOrder` |
+| Evaluate Reverse Polish Notation | Evaluates postfix expressions using a stack | `javac EvaluateReversePolishNotation.java && java EvaluateReversePolishNotation` |
+| Fibonacci Number | Calculates the nth Fibonacci number | `javac FibonacciNumber.java && java FibonacciNumber` |
+| Maximum Subarray | Finds the subarray with the largest sum | `javac MaxSubArray.java && java MaxSubArray` |
+| Peak Index in a Mountain Array | Finds the peak index in a mountain-shaped array | `javac PeakIndexInAMonuntainArray.java && java PeakIndexInAMonuntainArray` |
+| Remove Duplicates from Sorted List | Removes duplicate nodes from a sorted linked list | `javac RemoveDuplicatesFromSortedList.java && java RemoveDuplicatesFromSortedList` |
+| Running Sum of 1D Array | Computes the cumulative sum of an array | `javac RunningSum1darray.java && java RunningSum1darray` |
+| Single Number | Finds the element that occurs only once | `javac SingleNumber.java && java SingleNumber` |
 
 ### Sorting
 
@@ -34,10 +44,12 @@ A collection of Java and C++ exercises covering fundamental algorithms and matri
 
 - **Linear Search:** `LinearSearch.java`
 - **Binary Search:** `BinarySearch.java`
+- **Peak Index in a Mountain Array:** `PeakIndexInAMonuntainArray.java`
 
 ### Recursion
 
 - **String Reversal and Palindrome:** `main.java`
+- **Fibonacci Number:** `FibonacciNumber.java`
 
 ### Data Structures
 
@@ -45,6 +57,17 @@ A collection of Java and C++ exercises covering fundamental algorithms and matri
 - **Circular Linked List:** `CLL.java` — menu for circular insertion, deletion, and display
 - **Doubly Linked List:** `DLL.java` — menu for bidirectional insertion, deletion, and display
 - **Binary Tree Traversals:** `DSATree.java` — demonstrates in-order, pre-order, and post-order traversal
+- **Remove Duplicates from Sorted List:** `RemoveDuplicatesFromSortedList.java`
+
+### Arrays and Stacks
+
+- **Baseball Game:** `BaseballGame.java`
+- **Container With Most Water:** `ContainerWithMostWater.java`
+- **Create Target Array in Given Order:** `CreateTargetArrayInGivenOrder.java`
+- **Evaluate Reverse Polish Notation:** `EvaluateReversePolishNotation.java`
+- **Maximum Subarray:** `MaxSubArray.java`
+- **Running Sum of 1D Array:** `RunningSum1darray.java`
+- **Single Number:** `SingleNumber.java`
 
 ## C++ Programs
 
@@ -60,23 +83,36 @@ A collection of Java and C++ exercises covering fundamental algorithms and matri
 ## Project Structure
 
 ```text
-Placement Training/
-├── BubbleSort.java
-├── SelectionSort.java
-├── InsertionSort.java
-├── LinearSearch.java
-├── BinarySearch.java
-├── main.java
-├── SLL.java
-├── CLL.java
-├── DLL.java
-├── DSATree.java
-├── Matrix.cpp
-├── Print.cpp
-├── MatrixRowSum.cpp
-├── MatrixColumnSum.cpp
-├── Count1InMatrix.cpp
-└── IndexAddMatrix.cpp
+Placement-Training/
+├── README.md
+├── Java programs
+│   ├── BubbleSort.java
+│   ├── SelectionSort.java
+│   ├── InsertionSort.java
+│   ├── LinearSearch.java
+│   ├── BinarySearch.java
+│   ├── main.java
+│   ├── SLL.java
+│   ├── CLL.java
+│   ├── DLL.java
+│   ├── DSATree.java
+│   ├── BaseballGame.java
+│   ├── ContainerWithMostWater.java
+│   ├── CreateTargetArrayInGivenOrder.java
+│   ├── EvaluateReversePolishNotation.java
+│   ├── FibonacciNumber.java
+│   ├── MaxSubArray.java
+│   ├── PeakIndexInAMonuntainArray.java
+│   ├── RemoveDuplicatesFromSortedList.java
+│   ├── RunningSum1darray.java
+│   └── SingleNumber.java
+└── C++ programs
+    ├── Matrix.cpp
+    ├── Print.cpp
+    ├── MatrixRowSum.cpp
+    ├── MatrixColumnSum.cpp
+    ├── Count1InMatrix.cpp
+    └── IndexAddMatrix.cpp
 ```
 
 ## Getting Started
